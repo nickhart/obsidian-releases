@@ -26689,5 +26689,12 @@
     "author": "Kasukabe Tsumugi",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Render Liuyao hexagrams from fenced code blocks.",
     "repo": "baendlorel/obsidian-liuyao"
+  },
+  {
+    "id": "md2do",
+    "name": "md2do",
+    "author": "Nicholas Hart",
+    "description": "Manage tasks in markdown with due dates, priorities, assignees, tags, and Todoist sync.",
+    "repo": "TeamNickHart/md2do-obsidian"
   }
 ]
